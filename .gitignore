@@ -1,0 +1,8 @@
+# secrets
+.streamlit/secrets.toml
+.env
+#python files that should not be uploaded 
+.venv/
+venv/
+__pycache__/
+*.pyc  
