@@ -1,0 +1,11 @@
+   toml
+[theme]
+base = "light"
+primaryColor = "#B03A6F"
+backgroundColor = "#FDF0F5"
+secondaryBackgroundColor = "#F9DCE8"
+textColor = "#4A1D35"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"

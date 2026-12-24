@@ -1,0 +1,7 @@
+   
+streamlit
+sqlalchemy
+bcrypt
+python-dotenv
+google-genai
+
